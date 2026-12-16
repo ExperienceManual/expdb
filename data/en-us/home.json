@@ -8,7 +8,7 @@
   "description": "A sense that you are in an environment where things are comfortable, familiar, safe, and that in some sense you 'belong' there.",
   "perceptions": ["This environment is familiar and comfortable to me.","It's a part of an important identity."],
   "desires": ["desire for comfort","desire for safety","desire for territory"],
-  "sensations": ["comfort","calm"],
+  "sensations": ["comfort","calmness"],
   "related": ["desire for meaning" ],
   "opposites": ["disorientation","not belonging"],
   "examples": ["your house","your social group","your lifestyle","your normal frame of mind"],
@@ -17,7 +17,7 @@
       "description": "A space that you call your own, return to often, have many memories, and keep your favorite stuff.",
       "perceptions": ["This place is mine as much as it is anyone else's.","It's familiar and comfortable.","It's where my life is centered."],
       "desires": ["desire for comfort","desire for safety","desire for territory"],
-      "sensations": ["calm"],
+      "sensations": ["calmness"],
       "guidance": [{
           "description": "Optimizing your space to improve your mental health is something that anyone can benefit from.",
           "attribution": "Mental Health America",
@@ -51,14 +51,14 @@
       "description": "A place you've visited many times where you've had positive experiences.",
       "perceptions": ["This place is familiar and comfortable.","I've had many good experiences here.","It's part of my identity."],
       "desires": ["desire for comfort","desire for safety"],
-      "sensations": ["calm","nostalgia"],
+      "sensations": ["calmness","nostalgia"],
       "examples": ["grandparent's home", "family vacation spot","favorite spot in the park"]
   },{
       "name": "spiritual home",
       "description": "A place that speaks to your deepest existential self.",
       "perceptions": ["This place is familiar and comfortable.","I've had good and profound experiences here.","It's part of my identity."],
       "desires": ["desire for comfort","desire for safety","desire for meaning"],
-      "sensations": ["meaning","calm","nostalgia"],
+      "sensations": ["meaning","calmness","nostalgia"],
       "examples": ["religious building", "natural wonder", "night sky"]
   },{
       "name": "activity home",
@@ -79,8 +79,8 @@
       "perceptions": ["This cultural setting is familiar and comfortable.","I'm competent in it.","I've had many good experiences with it.","It's part of my identity."],
       "desires": ["desire for comfort","desire for social status"],
       "sensations": ["many"],
-      "related": ["xenophobia"],
-      "examples": ["preference for your culture's food"],
+      "related": ["aversion to strangers"],
+      "examples": ["Preference for your culture's food."],
       "opposites": ["foreign place"]
   },{
       "name": "mindset home",

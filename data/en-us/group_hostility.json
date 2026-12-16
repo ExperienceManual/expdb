@@ -8,7 +8,7 @@
   "description": "Strongly negative feelings about members of a particular social structure.",
   "perceptions": ["This person belongs to a group that conflicts with part of how I see myself.","Any experience with them would be negative.","They've done something I don't like or they don't like me."],
   "desires": ["desire for comfort","desire for safety","desire for social status"],
-  "sensations": ["dismay","disrespect","fear","anger","vengeance","distrust","aversion to strangers"],
+  "sensations": ["dismay","disrespect","fear","anger","vengefulness","distrust","aversion to strangers"],
   "results": ["saying bad things about the group","stereotyping individuals with group characteristics"],
   "guidance": [{
       "description": "There may be a good reason to be hostile to a group. Or maybe you're just perpetuating something that doesn't have to be. See guidance for enmity.",

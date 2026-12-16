@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250403",
-  "updateDate": "20250609",
+  "updateDate": "20261214",
   "name": "cheating",
   "valence": 0,
   "quote": "I'm just gonna peek.",
@@ -118,10 +118,6 @@
       "perceptions": ["I'm hiding a portion of my true identity.","I want to gain an edge over them."],
       "desires": ["desire for a valued asset","desire for social influence"],
       "sensations": ["attack","many"],
-      "guidance": [{
-          "description": "A deceptive appearance could be a gag, a sports tactic, or a prelude to crime.",
-          "references": ["commiting a crime"]
-      }],
       "examples": ["dating app catfish","scammers","spies"]
   },{
       "name": "defensive deception",

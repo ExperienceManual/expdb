@@ -27,7 +27,7 @@
       "results": ["You may have negative feelings about others and/or yourself."],
       "guidance": [{
           "description": "If you're interested in helping homeless people in your area, consider a local web search.",
-          "references": ["search"]
+          "references": ["__SEARCH_LINKS__"]
       }],
       "examples": ["living in a homeless shelter"]
   },{

@@ -17,7 +17,7 @@
       "references": ["https://www.indeed.com/career-advice/career-development/getting-out-of-your-comfort-zone","https://www.forbes.com/councils/forbescoachescouncil/2023/04/17/18-actionable-tips-for-stepping-out-of-your-comfort-zone/"]
   }],
   "variations": [{
-      "name": "wanting to feel better",
+      "name": "desire to feel better",
       "description": "Wanting to attain an experience with less physical or mental discomfort. Even just feeling normal would be a relief.",
       "perceptions": ["My body or mind is not feeling well."],
       "sensations": ["discomfort","pain"],
@@ -35,7 +35,7 @@
       "name": "desire to feel better about yourself",
       "description": "Wanting to avoid negative feelings about yourself.",
       "perceptions": ["I sometimes have negative feelings about myself.","These are uncomfortable.","Avoiding them is good."],
-      "sensations": ["repression","entitled","victim","unhealthy self-regard"]
+      "sensations": ["repression","unhealthy self-regard"]
   }],
   "commentaries": [{
       "quote": "It may be helpful to be aware if longing for the presence or absence of specific brain chemicals is distracting you needlessly from the present."
@@ -71,11 +71,11 @@
             }
           }
       },{
-          "names": ["wanting to feel better"],
+          "names": ["desire to feel better"],
           "predominantType": "impulse",
           "levels": {
             "3,2,1": {
-              "experiences": ["wanting to feel better","desire to improve health"]
+              "experiences": ["desire to feel better","desire to improve health"]
             },
             "4": {
               "experiences": ["narration"]

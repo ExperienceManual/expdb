@@ -1,15 +1,15 @@
 {
   "lang": "en/us",
   "createDate": "20250217",
-  "updateDate": "20250802",
+  "updateDate": "20261213",
   "name": "advantaged",
-  "alternateNames": ["powerful","expertise"],
+  "alternateNames": ["powerful"],
   "valence": 0,
   "quote": "I know how to solve this problem.",
   "description": "The sense that you have an ability to understand or influence an aspect of the shared environment more than others. It does not necessarily mean you feel yourself generally 'better' than others.",
   "perceptions": ["I have the ability to change the environment or solve a problem.","I can do this better than many other people."],
   "desires": ["desire for a particular outcome","desire for social influence"],
-  "sensations": ["pride","responsibility","self-confidence","optimism"],
+  "sensations": ["pride","responsibility","healthy self-regard","optimism"],
   "related": ["agency","competence"],
   "opposites": ["disadvantaged"],
   "comparisons": [{
@@ -27,10 +27,10 @@
       "description": "A sense that you have political influence -- having some authority to decide who's right, how different categories of people interact with other, and what the group should value.",
       "perceptions": ["I have the ability to change the social environment or solve a social problem.","I can do this more effectively than many other people."],
       "desires": ["desire to improve","desire for social influence"],
-      "sensations": ["pride","responsibility","self-confidence"],
+      "sensations": ["pride","responsibility","healthy self-regard"],
       "guidance": [{
           "description": "See guidance for social influence.",
-          "references": ["desure for social influence"]
+          "references": ["desire for social influence"]
       }],
       "examples": ["mediator","mayor","prime minister","club president"]
   },{
@@ -38,7 +38,7 @@
       "description": "The sense that your are more able than most to be able to shape the physical environment for the benefit of you or your social group.",
       "perceptions": ["I have the ability to change the physical environment.","I can do this more effectively than many other people."],
       "desires": ["desire to improve","desire for social influence"],
-      "sensations": ["pride","responsibility","self-confidence"],
+      "sensations": ["pride","responsibility","healthy self-regard"],
       "guidance": [{
           "description": "There are many references available for increasing your physical strength.",
           "references": ["https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/","https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/strength-training/art-20046670","https://www.healthline.com/health/fitness/how-to-build-strength-guide"]
@@ -49,7 +49,7 @@
       "description": "The sense that you are more able than most to be able to resolve problems in the world of ideas.",
       "perceptions": ["I have the ability to resolve problems in the idea environment.","I can do this more effectively than many other people."],
       "desires": ["desire to improve","desire for social influence"],
-      "sensations": ["pride","responsibility","self-confidence"],
+      "sensations": ["pride","responsibility","healthy self-regard"],
       "guidance": [{
           "description": "How to build your critical thinking skills in 7 steps (with examples)",
           "attribution": "Julia Martins on asana.com",

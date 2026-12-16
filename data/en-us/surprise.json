@@ -1,12 +1,12 @@
 {
   "lang": "en/us",
   "createDate": "20250223",
-  "updateDate": "20260824",
+  "updateDate": "20261215",
   "name": "surprise",
   "valence": 0,
   "quote": "I didn't expect you to be there!",
   "description": "A perception that what just happened that was counter to expectations in some way. Whether the surprise is positive or negative depends on the context.",
-  "perceptions": ["Something happened that directly conflicts with an expectation."],
+  "perceptions": ["Something happened that directly conflicts with an expectation, prediction, or assumption."],
   "desires": ["desire for order"],
   "sensations": ["many"],
   "results": ["Surprise will quickly change into some other experience such as delight or anger. It may raise your energy level into excitement, or maybe not."],
@@ -14,11 +14,11 @@
       "description": "Surprise is a basic ation of the mind that's a 'gateway' sensation to many other experiences and is important in directing our attention.",
       "references": ["https://www.psychologytoday.com/us/blog/surprise/202205/the-power-surprise","https://www.wnycstudios.org/podcasts/takeaway/segments/surprise-unexpected-why-it-feels-good-and-why-its-good-us"]
   }],
-  "related": ["excitement", "delight", "horror", "confusion","wonder","expectation error"],
+  "related": ["excitement", "delight", "horror", "confusion","wonder","expectation error","prediction error", "core assumption error"],
   "opposites": ["anticipation", "boredom"],
   "comparisons": [{
       "links": ["excitement"],
-      "description": "Surprise is a violation of your prediction. The relevance of the violation may lead to the higher energy level of excitement."
+      "description": "Surprise is a violation of a prediction, expectation, or assumption. The relevance of the violation may lead to the higher energy level of excitement."
   }],
   "examples": [ "The kids knocked the vase off the shelf, which crashed loudly.", "I'd expected the trip to be good, but not that good." ],
   "variations": [{

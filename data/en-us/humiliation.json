@@ -10,7 +10,7 @@
     "desires": ["desire for social status","desire for order"],
     "sensations": ["dismay","resentment","injustice","defense","rejection"],
     "related": ["shame"],
-    "opposites": ["dignity","pride"],
+    "opposites": ["dignified","pride","encouraged by others"],
     "examples": ["Tripping in an important sports event.","Being the subject of negative rumors"],
     "guidance": [{
         "description": "Humiliation is a painful social experience, but there are some potentially useful tips out there.",
@@ -23,7 +23,7 @@
         "desires": ["desire for social status","desire for order","desire for justice"],
         "sensations": ["dismay","resentment","injustice","defense"],
         "related": ["shame"],
-        "opposites": ["dignity","pride"],
+        "opposites": ["dignified","pride"],
         "examples": ["playground taunting","dunce cap","being the subject of rumors"]
     },{
         "name": "degrading someone",
@@ -34,9 +34,9 @@
         "personOfInterestExperiences": ["degraded","humilation"],
         "examples": ["Telling an embarrassing story about someone in front of an important audience."],
         "related": ["shaming someone"],
-        "opposites": ["appreciation","encouraged"],
+        "opposites": ["appreciation","encouraging others"],
         "comparisons": [{
-            "links": ["shaming"],
+            "links": ["shaming someone"],
             "description": "With 'shaming', there's an accusation of breaking an important social rule. 'Humiliating' someone is a general attack on their status and self-worth even when no rule was broken."
         }],
         "guidance": [{

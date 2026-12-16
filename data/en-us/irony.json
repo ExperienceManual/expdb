@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250423",
-  "updateDate": "20250709",
+  "updateDate": "20261215",
   "name": "irony",
   "valence": 0,
   "quote": "I got the very thing I was trying to avoid.",
@@ -21,7 +21,7 @@
   },{
       "name": "situational irony",
       "description": "The sense that what happened is the opposite of what's expected.",
-      "perceptions": ["Something happened that was counter to expectations.","There's a lesson or something amusing in that prediction error."],
+      "perceptions": ["Something happened that was counter to expectation or prediction.","There's a lesson or something amusing in that error."],
       "desires": ["desire for order","desire for knowledge"],
       "sensations": ["dissatisfaction","dismay","humor","humility","dissonance","novelty"],
       "examples": [ "The Titanic was said to be unsinkable, but sank on its first trip.", "My dog ate his new certificate of obedience."]

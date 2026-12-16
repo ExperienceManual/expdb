@@ -7,20 +7,20 @@
   "quote": "I'll believe that statement when you can back it up.",
   "description": "A desire for validating evidence before establishing the accuracy of a proposal or explanation.",
   "perceptions": ["Someone has made a claim about something.","I need compelling evidence before accepting that claim."],
-  "desires": ["desire for knowledge","desire for clear perception"],
+  "desires": ["desire for knowledge","aversion to misinformation"],
   "sensations": ["doubt","distrust"],
   "guidance": [{
       "description": "These tips on cultivating a skeptical mindset may be of use beyond the world of financial accounting.",
       "references": ["https://financialaccountant.co.uk/features/5-tips-to-cultivate-a-sceptical-mindset/"]
   }],
-  "related": ["cynicism", "contrarian","deduction","generalization"],
+  "related": ["cynicism", "deduction","generalization"],
   "opposites": ["faith","trust"],
   "variations": [{
       "name": "skeptical outlook",
       "tags": ["trait"],
       "description": "A general habit of requiring validation of information before admitting it for deeper consideration.",
       "perceptions": ["Someone has made a claim about something.","I always need compelling evidence before accepting that claim."],
-      "desires": ["desire for knowledge","desire for clear perception"],
+      "desires": ["desire for knowledge","aversion to misinformation"],
       "sensations": ["doubt","distrust"],
       "related": ["cynical outlook", "pessimistic outlook"]
   }],
@@ -31,8 +31,8 @@
       "links": ["cynicism"],
       "description": "Cynicism assumes people always act out of self-interested intentions. Skepticism doesn't assumes bad intentions, but that confusion and mistakes are common."
   },{
-      "links": ["contrarian"],
-      "description": "A contrarian is likely to take the non-mainstream view on many topics. A skeptic is fine with a mainstream view as long as there's appropriate evidence for it."
+      "links": ["desire to differentiate"],
+      "description": "A skeptic is data-driven, so is fine with a mainstream view as long as there's appropriate evidence for it. On the other hand, a contrarian is likely to take a non-mainstream view on many topics regardless of the evidence."
   }],
   "commentaries": [{
       "quote": "The world is full of unhealthy and poisonous information. Skepticism is the desire to validate the purity an unknown statement before consuming it into your pattern pile: identify the quality, confirm that others have consumed it without unwanted side effects, and then perhaps taking a small bite to test it."

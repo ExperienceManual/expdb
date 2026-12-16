@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250208",
-  "updateDate": "20250901",
+  "updateDate": "20261214",
   "name": "desire",
   "alternateNames": ["want"],
   "valence": 0,
@@ -12,7 +12,7 @@
   "otherVariations": [
     "desire for agency",
     "desire for comfort",
-    "desire for environment_knowledge",
+    "desire for knowledge",
     "desire for food",
     "desire for meaning",
     "desire for parenthood",
@@ -21,9 +21,10 @@
     "desire for safety",
     "desire for sex",
     "desire for sleep",
-    "desire for social_contact",
-    "desire for social_influence",
-    "desire for social_status",
+    "desire to be perceived a certain way",
+    "desire for social contact",
+    "desire for social influence",
+    "desire for social status",
     "desire for stimulation",
     "desire for territory",
     "desire to improve",
@@ -36,16 +37,9 @@
   "opposites": ["aversion"],
   "comparisons": [{
       "links": ["love"],
-      "description": "'Love' is defined by EM as a persistent desire to experience something over and over."
+      "description": "'Love' is defined by EM as a pattern of a persistent desire to experience something over and over."
   }],
   "variations": [{
-      "name": "desire for a particular outcome",
-      "description": "The sensation of wanting a particular thing to happen while being aware it might not happen.",
-      "desires": ["many"],
-      "sensations": ["hope", "anxiety", "anticipation"],
-      "examples": ["Playing roulette.","Wanting your kid to win the race."],
-      "opposites": ["aversion for a particular outcome"]
-  },{
       "name": "desire to solve a problem",
       "description": "Wanting to be involved in resolving a perceived problem.",
       "desires": ["desire for agency","desire for a particular outcome","desire for comfort","desire for social status"],

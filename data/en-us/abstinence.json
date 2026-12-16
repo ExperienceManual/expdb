@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20241130",
-  "updateDate": "20261101",
+  "updateDate": "20261213",
   "name": "abstinence",
   "alternateNames": ["refraining"],
   "valence": 0,
@@ -22,18 +22,20 @@
   }],
   "variations": [{
       "name": "hesitant abstinence",
-      "alternateNames": ["approach-avoidance conflict"],
+      "alternateNames": ["abstinence with regret","approach-avoidance conflict"],
       "description": "The internal conflict of wanting to avoid something while also partly wanting to indulge in it.",
       "perceptions": [ "Someone or something is tempting me away from a goal of avoiding something.", "Avoiding this thing is pretty important to me.", "But the downside of not doing it also feels significant." ],
       "desires": [ "desire for comfort", "desire for social status", "desire to improve" ],
-      "sensations": [ "dissonance","satisfaction","regret" ]
+      "sensations": [ "dissonance","satisfaction","regret" ],
+      "related": ["guilty pleasure"]
     },{
       "name": "satisfied abstinence",
+      "alternateNames": ["abstinence with pride"],
       "description": "A gentle sense of pride for successfully living up to the goal of avoiding something that may have brought pleasure or relief.",
       "perceptions": [ "Someone or something tempted me away from the goal of avoiding something.", "But avoiding the thing is very important to me.", "I was successfully avoided it." ],
       "desires": [ "desire for comfort", "desire for social status", "desire to improve", "desire for meaning" ],
       "sensations": ["pride","satisfaction"],
-      "related": ["resolve","healthy self-regard"]
+      "related": ["healthy self-regard"]
     },{
       "name": "frugality",
       "tags": ["pattern"],
@@ -52,7 +54,7 @@
       "description": "The habitual practice of avoiding unnecessary social communication.",
       "perceptions": ["I'm confident in myself.","I don't need to engage in meaningless social contact.","I recognize there is sometimes social pressure to reaffirm relationships.","I'll reserve my communication for meaningful things.","People who engage in small talk are shallow."],
       "desires": ["desire for personal identity"],
-      "sensations": ["satisfaction","disapproval"],
+      "sensations": ["satisfaction","negative judgment"],
       "results": ["You may gain a reputation as a serious person or as a distant/aloof person."],
       "guidance": [{
           "description": "There are several reasons people refrain from social pleasantries. Maybe it feels boring. Maybe there's a self-image involved. Maybe there's anxiety about making a verbal mistake. Here are some references.",
@@ -63,18 +65,20 @@
       }] 
     },{
       "name": "chastity",
+      "alternateNames": ["abstaining from sexual contact"],
       "tags": ["pattern","virtue"],
       "description": "The habitual practice of avoiding unnecessary sexual contact.",
       "perceptions": ["I'm saving myself for the right person and right time.","Sexual contact has several potentially serious implications."],
-      "sensations": ["satisfaction","anxiety"],
+      "sensations": ["satisfaction","anxiety","dissonance"],
       "results": ["You may gain a reputation as a wholesome person or a prude."],
+      "desires": ["desire for safety","desire for sex"],
       "guidance": [{
           "description": "Tips on maintaining chastity.",
           "references": ["https://chastity.com/2015/08/10-tips-to-stay-chaste","https://www.aberdeennews.com/story/lifestyle/2014/06/30/10-tips-for-staying-chaste/44961909/"]
       }]
     },{
       "name": "temperance",
-      "alternateNames": ["moderation"],
+      "alternateNames": ["moderation", "abstaining from mood altering substances"],
       "tags": ["pattern","virtue"],
       "description": "The habitual practice of strictly controlling your engagement in unnecessary pleasures.",
       "perceptions": ["I believe that indulging in pleasures is unhealthy in the long run.","I prefer to moderate my participation in certain pleasurable activities."],

@@ -11,7 +11,7 @@
     "sensations": ["anxiety",""],
     "results": ["Interfering may be welcome or unwelcome depending on the context."],
     "personOfInterestExperiences": ["frustration","anger","gratitude","delight"],
-    "related": ["attacking","defense"],
+    "related": ["attack","defense"],
     "opposites": ["being helpful"],
     "examples": ["We may be able to slow the competitor's sale by pitching a lower price.","The herbicide slows down weed growth.","The basketball player tried to stop the opposing player from getting a clear shot.","Medicine slows the advance of the deadly disease."],
     "variations": [{
@@ -23,14 +23,14 @@
         "results": ["Depending on whether the process in question is desirable or not, the results of interference may be seen as positive or negative.","The interference may cause additional work."],
         "examples": ["Having a baby makes it harder to get good sleep.","Mildew attacks plants in your garden."],
         "opposites": ["helpfulness"],
-        "related": ["defense","attacking"],
+        "related": ["defense","attack"],
         "guidance": [{
             "description": "Often interference is a setback that can be frustrating. See guidance for 'frustration'.",
             "references": ["frustration"]
         }]
     }],
     "comparisons": [{
-        "links": ["attacking"],
+        "links": ["attack"],
         "description": "The effect of 'interfering' is not directly to harm the target, but rather to slow or stop a certain behavior. With 'attacking' the goal is directed at the target's health."
     }],
     "commentaries": [{

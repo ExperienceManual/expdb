@@ -1,14 +1,14 @@
 {
   "lang": "en/us",
   "createDate": "20250311",
-  "updateDate": "20250630",
+  "updateDate": "20261213",
   "name": "annoyance",
   "valence": -1,
   "quote": "Our walk was nice except for the mosquitos.",
   "description": "A desire to stop a repeated unwanted mild experience from intruding on a preferred experience.",
   "perceptions": ["There's a minor neutral or negative experience intruding on my larger experience.","It would be better if that unwanted minor thing went away."],
-  "desires": ["desire to resolve the annoyance"],
-  "sensations": ["endurance","dissonance"],
+  "desires": ["desire for comfort","desire for a particular outcome"],
+  "sensations": ["mental endurance","dissonance"],
   "guidance": [{
       "description": "What causes irritability and 7 strategies to cope",
       "attribution": "Cleveland Clinic",
@@ -21,8 +21,8 @@
       "name": "pet peeve",
       "description": "A particular unwanted minor experience that you have a personal distaste for but might not bother others.",
       "perceptions": ["There's a minor neutral or negative experience intruding on my larger experience.","This bothers me more than it does other people.","It would be better if that unwanted minor thing went away."],
-      "desires": ["desire to resolve the annoyance"],
-      "sensations": ["endurance","dissonance"],
+      "desires": ["desire for comfort","desire for a particular outcome"],
+      "sensations": ["mental endurance","dissonance"],
       "guidance": [{
           "description": "If your pet peeve is barking too often, these articles may be of interest.",
           "references": ["https://www.psychologytoday.com/us/blog/be-the-sun-not-the-salt/202412/why-little-things-drive-us-crazy","https://hammondpsychology.com/how-to-cope-with-pet-peeves/"]

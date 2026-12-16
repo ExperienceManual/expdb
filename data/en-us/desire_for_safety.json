@@ -34,7 +34,7 @@
       "results": ["desire to remove or escape the perceived threat"],
       "guidance": [{
           "description": "See guidance for social tension.",
-          "references": ["social_tension"]
+          "references": ["social tension"]
       }]
     }
   ],

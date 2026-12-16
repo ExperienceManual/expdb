@@ -17,12 +17,12 @@
   }],
   "variations": [{
       "name": "attention-seeking weird",
-      "description": "A person or group you perceive as trying to be unusual in order to get attention for some reason.",
+      "description": "A perception that a person or group is trying to be unusual in order to get attention for some reason.",
       "perceptions": ["There's an aspect of that person, group, or thing that's unusual.","The aspect is neither admirable nor disgusting.","They're doing it just to stand out."],
       "desires": ["desire for order"],
       "sensations": ["curiosity","aversion","admiration","disrespect","dissonance"],
-      "related": ["trying to be weird"],
-      "examples": ["show-business entertainers"]
+      "personOfInterestExperiences": ["desire to differentiate"],
+      "examples": ["Show-business entertainers."]
   },{
       "name": "silly weird",
       "description": "A person or group you perceive as trying to be funny, but instead seem more immature than appropriate.",
@@ -34,8 +34,8 @@
       "name": "good weird",
       "description": "Perception of something or someone unusual in a way you admire, but don't necessarily want to copy.",
       "perceptions": ["There's an aspect of that person, group, or thing that's unusual.","The aspect is somewhat admirable.","Not sure I want to copy them, but I'm glad they're that way."],
-      "desires": ["desire for stimulation"],
-      "sensations": ["curiosity","admiration for the unusual"],
+      "desires": ["desire for stimulation","desire for novelty"],
+      "sensations": ["curiosity"],
       "examples": ["An unusual outfit on a movie star that you appreciate.","A visit to the modern art museum."],
       "guidance": [{
           "description": "Too often we hide or suppress our weirdness because people don’t understand it. Don’t do this! To be more creative, to do brilliant work, you need to be prepared to be odd.",
@@ -47,8 +47,8 @@
       "description": "Perception of something unusual and perhaps slightly digusting, that you would prefer to avoid experiencing again if possible",
       "perceptions": ["There's an aspect of that person, group, or thing that's unusual.","The aspect is pretty annoying.","It would be nice if they were just normal."],
       "desires": ["desire for order"],
-      "sensations": ["curiosity","contempt for the unusual","disgust"],
-      "examples": ["an unusual outfit on a movie star that you dislike","a bad hallucination"]
+      "sensations": ["curiosity","focus on familiar","disgust"],
+      "examples": ["An unusual outfit on a movie star that you dislike","a bad hallucination."]
   }],
   "commentaries": [{
       "quote": "People who have a taste for novelty probably like 'weird' more than those that have more constrained preferences."

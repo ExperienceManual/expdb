@@ -1,23 +1,23 @@
 {
   "lang": "en/us",
   "createDate": "20250426",
-  "updateDate": "20261031",
+  "updateDate": "20261215",
   "name": "distrust",
   "alternateNames": ["mistrust"],
   "valence": -1,
   "quote": "They've screwed up my order too often.",
-  "description": "A solid sense that someone or something has a low likelihood of conforming to a particular prediction.",
+  "description": "A solid sense that someone or something has a low likelihood of conforming to a particular expectation.",
   "perceptions": ["This person, group, idea, or tool is supposed behave in a certain way.","My sense is that the odds of this outcome are so low that I'm not willing to base my actions on it."],
   "desires": ["desire for agency"],
   "sensations": ["dissatisfaction","doubt"],
-  "results": ["The predicted outcome may occur or it might not. Either way, future prediction patterns may change."],
+  "results": ["The expected or predicted outcome may occur or it might not. Either way, future patterns may change."],
   "guidance": [{
       "description": "See guidance for 'trust'.",
       "references": ["trust"]
   }],
-  "related": ["pessimism","ill will","cynicism","skeptical","paranoia"],
+  "related": ["pessimism","ill will","cynicism","skepticism","paranoia"],
   "opposites": ["trust", "optimism"],
-  "examples": ["assuming your kid will waste too much time with video games", "not trusting the government agency to finish the permit on time", "I don't think that low tire is going to make it to the service station." ],
+  "examples": ["Assuming your kid will waste too much time with video games.", "Not trusting the government agency to finish the permit on time.", "I don't think that low tire is going to make it to the service station." ],
   "comparisons": [{
       "links": ["pessimism"],
       "description": "Pessimism focuses more on the general outcome, for example, that you're probably going to lose the game. Distrust is about specific things, for instance, that you have bad luck or that your opponent is probably going to cheat."
@@ -36,7 +36,7 @@
           "description": "This article has advice for recognizing suspicious individuals in the workplace.",
           "references": ["https://thereceptionist.com/blog/how-to-handle-suspicious-activity-in-your-lobby"] 
       }],
-      "related": ["pessimism","ill will","cynicism","skeptical","paranoia"],
+      "related": ["pessimism","ill will","cynicism","skepticism","paranoia"],
       "opposites": ["trust", "optimism"],
       "examples": ["It's weird that stranger seems to be following us.","My friend is acting strangely."], 
       "comparisons": [{

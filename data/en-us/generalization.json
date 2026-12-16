@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250223",
-  "updateDate": "20251231",
+  "updateDate": "20261215",
   "name": "generalization",
   "valence": 0,
   "quote": "I've observed that birds have feathers.",
@@ -12,10 +12,10 @@
   "examples": ["Every time I'm around that cat, I sneeze."],
   "variations": [{
       "name": "stereotyping",
-      "description": "Predicting that every member of a groups share all characteristics perceived to be common within the group.",
+      "description": "Expecting that every member of a groups share all characteristics perceived to be common within the group.",
       "perceptions": ["This person, place, or thing is similar in some ways to something I've experienced before."],
       "desires": ["desire for knowledge"],
-      "results": ["assume that the person, place, or thing shares other characteristics"],
+      "results": ["You may base actions on the expectation that the person, place, or thing shares other characteristics."],
       "guidance": [{
         "description": "Stereotypes can be accurate statements about current statistical group differences, but they can be inaccurate when applied to individuals.",
         "references": ["https://www.allsides.com/translator/stereotypes"]

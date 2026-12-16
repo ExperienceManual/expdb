@@ -57,10 +57,10 @@
         "name": "desire to promote",
         "description": "Wanting to enhance the reputation of your social group.",
         "perceptions": ["I'm proud of my group. More people should hear good things about it."],
-        "desires": ["desire for social status","desire for social contact"],
+        "desires": ["desire for social status","desire for social contact","desire for social influence"],
         "results": ["Maybe you'll improve the reputation of the group and more people will want to join it. Or perhaps it will devolve into a tribal shouting match."],
         "examples": ["Speaking kindly of your group.","Missionary work."],
-        "related": ["desire to persuade","bragging","communication"],
+        "related": ["bragging","communication"],
         "guidance": [{
             "description": "Talking positively about your group to others is a form of advertising not that much different than the business world. Here are a variety of references that may be of interest.",
             "references": ["https://www.entrepreneur.com/growing-a-business/5-tips-for-practicing-self-promotion-without-being-totally/308559","https://writingcooperative.com/how-to-self-promote-without-annoying-everyone-21984a5f3bfe","https://thecreativeindependent.com/guides/a-creative-persons-guide-to-thoughtful-promotion/"]

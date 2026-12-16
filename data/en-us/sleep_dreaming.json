@@ -1,7 +1,7 @@
 {
     "lang": "en/us",
     "createDate": "20251208",
-    "updateDate": "20251208",
+    "updateDate": "20261213",
     "name": "sleep dreaming",
     "alternateNames": ["dreaming"],
     "valence": 0,
@@ -29,10 +29,6 @@
         "sensations": ["many"],
         "results": ["You may or may not remember details upon waking.","The dream may or may not reflect something important about your state of mind."],
         "related": ["daydreaming"],
-        "guidance": [{
-            "description": "These articles outline how to see if your dreams might reveal something about your state of mind.",
-            "references": ["https://www.sleepfoundation.org/dreams/dream-interpretation","https://www.rafaelkruger.com/how-to-interpret-dreams-like-carl-jung"]
-        }],
         "comparisons": [{
             "links": ["dreaming"],
             "description": "In lucid dreaming, you're aware that it's a dream. Many people have experienced lucid dreaming, but for most people it's not common."

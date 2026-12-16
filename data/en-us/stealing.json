@@ -26,10 +26,10 @@
         "personOfInterestExperiences": ["victim"],
         "examples": ["Robbing a bank.","Taking confidential documents.","Hacking to obtain personal data.","Using someone's patented idea without their permission."],
         "opposites": ["generosity"],
-        "related": ["attacking","cheating"],
+        "related": ["attack","cheating"],
         "guidance": [{
-            "description": "Most people considering a criminal act are desperate for money or adrenaline, but it may be worthwhile considering the likely perspective of the victim.",
-            "references": ["committing a crime"]
+            "description": "Most people considering a criminal act are desperate for money, adrenaline, or status, but it may be worthwhile considering the likely perspective of the victim.",
+            "references": ["committing a violent crime","committing a non-violent crime"]
         },{
             "description": "If you're primarily into the adrenaline aspect, it may be worth considering that there are lots of other things that generate adrenaline without harming another.",
             "references": ["https://www.wikihow.com/Get-an-Adrenaline-Rush","https://greenlight.com/learning-center/parenting-and-family/top-50-fun-activities-for-teens"]
@@ -39,13 +39,13 @@
         "description": "Posing as someone else to do something in their name that brings you benefit without their permission.",
         "perceptions": ["I want or need something valuable.","They won't give it to me.","I'll pretend I'm them and get it for myself."],
         "desires": ["desire for a valued asset","desire for social status","desire for safety"],
-        "sensations": ["excitement","guilt","anxiety","fear","committing a crime"],
+        "sensations": ["excitement","guilt","anxiety","fear","committing a non-violent crime"],
         "personOfInterestExperiences": ["victim"],
         "examples": ["Credit scams.","Using stolen passwords."],
-        "related": ["attacking","cheating"],
+        "related": ["attack","cheating"],
         "guidance": [{
             "description": "Most people considering a criminal act are desperate, but it may be worthwhile considering the likely perspective of the victim. Perpetrators may think they're only taking money from a big corporation, but they make the individual target feel unsafe.",
-            "references": ["committing a crime"]
+            "references": ["committing a non-violent crime"]
         }]
      },{
         "name": "swiping",
@@ -57,7 +57,7 @@
         "personOfInterestExperiences": ["victim"],
         "examples": ["Taking extra office supplies to use at home.","Taking some of your sibling's gum when they told you not to."],
         "opposites": ["generosity"],
-        "related": ["attacking","cheating"],
+        "related": ["attack","cheating"],
         "commentaries": [{
             "quote": "Taking a low-value item from someone outside of your immediate family is still considered illegal theft. Just because the store or office won't press charges doesn't mean taking their stuff is ok.",
             "tags": ["definition footnote"]

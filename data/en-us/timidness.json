@@ -1,11 +1,11 @@
 {
     "lang": "en/us",
     "createDate": "20250721",
-    "updateDate": "20250721",
+    "updateDate": "20261213",
     "name": "timidness",
     "valence": -1,
     "quote": "",
-    "description": "A desire to avoid outcomes where there's a prediction of any type of danger or chance of failure.",
+    "description": "Not acting on or defending your interests. Often rooted in a desire to avoid outcomes where there's a prediction of any type of danger or chance of failure.",
     "perceptions": ["It's important that I avoid any type of physical or social injury.","It would be best to avoid outcomes that could result in injury, anxiety, or failure."],
     "desires": ["desire for safety"],
     "sensations": ["anxiety","shyness"],
@@ -20,6 +20,10 @@
     },{
         "description": "See guidance for shyness.",
         "references": ["shyness"]
+    }],
+    "comparisons": [{
+            "links": ["self-doubt"],
+            "description": "You might have a negative evaluation of your worth (self-doubt), but not necessarily be timid about expressing yourself."
     }],
     "commentaries": [{
         "quote": "A timid mind is apt to mistake every scratch for a mortal wound.",

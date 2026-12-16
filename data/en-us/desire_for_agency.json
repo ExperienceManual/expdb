@@ -14,20 +14,20 @@
       "attribution": "Paul Napper and Anthony Rao",
       "references": ["https://www.mindful.org/seven-ways-to-develop-personal-agency/"]
   }],
-  "related": [ "responsibility", "self-confidence", "aspiration", "ambition", "agency", "advantaged" ],
+  "related": [ "responsibility", "healthy self-regard", "aspiration", "ambition", "agency", "advantaged" ],
   "opposites": ["apathy", "aimlessness", "hopelessness"],
   "variations": [{
       "name": "growing in responsibility",
       "description": "If you know that you've been in a training stage, then becoming ready for more responsibility is part of the process. It may come with impatience if others don't recognize your readiness.",
       "perceptions": ["I am now capable of making a decision on this topic.","Others might not be sure I'm ready."],
-      "desires": ["want to prove I can do it"],
+      "desires": ["desire to improve","desire for social influence","desire for social status","desire to make your mark"],
       "examples": ["kids growing up","employees ready for growth"]
     },{
       "name": "being held back",
       "description": "If you feel held back by those who are making decisions for you, this can lead to frustration or anger, especially if you disagree with them.",
       "perceptions": ["I am capable of making a decision on this topic.","Others are not letting me make decisions."],
-      "desires": ["want to to be given a chance"],
-      "sensations": ["frustration"],
+      "desires": ["desire for social influence","desire for social status"],
+      "sensations": ["frustration","resentment"],
       "examples": ["overbearing relationships","micromanagement"]
   },{
       "name": "desire to ditch constraints",

@@ -10,7 +10,7 @@
   "desires": ["desire for agency","desire for social contact","desire for safety","many"],
   "sensations": ["hope","social contact"],
   "results": ["You may be able to get people to help you or at least stop working against you. Or you might not."],
-  "related": [ "desire for social status", "self-confidence", "ambition"],
+  "related": [ "desire for social status", "ambition"],
   "opposites": ["desire for privacy"],
   "examples": ["Advertising.","Social media."],
   "variations": [{
@@ -32,7 +32,7 @@
       "description": "Being ready to threaten someone else's agency with negative consequences in order to get them to behave the way you want.",
       "perceptions": ["Others are not behaving the way I think they should.","They won't respond to a nice approach.","There should be consequences for them not following my guidance."],
       "desires": ["desire for agency","desire for order"],
-      "sensations": ["annoyance","distrust","confidence"],
+      "sensations": ["annoyance","distrust","unhealthy self-regard"],
       "guidance": [{
           "description": "Here are parenting and workplace guides to help think about reasonable consequences for guiding people you're in charge of.",
           "references": ["https://www.cdc.gov/parenting-toddlers/discipline-consequences/consequences.html","https://www.aihr.com/blog/disciplinary-action/"]

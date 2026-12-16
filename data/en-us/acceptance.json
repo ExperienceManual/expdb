@@ -27,7 +27,7 @@
         "results": ["Signing your name.","Saying 'yes'."],
         "examples": ["Saying 'I do' to a wedding vow.","Signing a release waiver for skydiving.","Signing bankruptcy papers."],
         "opposites": ["disagreement","misinterpretation"],
-        "related": ["winning","losing","agreeableness"]
+        "related": ["gaining","losing","agreeableness"]
     },{
         "name": "unhappy acceptance",
         "alternateNames":["resignation","being resigned"],
@@ -36,9 +36,9 @@
         "desires": ["desire for comfort"],
         "sensations": ["losing","dissatisfaction","dismay","discomfort"],
         "results": ["Attempt to move on."],
-        "opposites": ["resistance","winning"],
+        "opposites": ["resistance","gaining"],
         "examples": ["Moving on after losing the championship."],
-        "related": ["loss","grief"],
+        "related": ["losing","grief"],
         "guidance": [{
             "description": "See guidance for the various forms of loss.",
             "references": ["losing"]

@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250306",
-  "updateDate": "20250625",
+  "updateDate": "20261213",
   "name": "aspiration",
   "alternateNames": ["desire for a particular outcome"],
   "valence": 1,
@@ -14,8 +14,8 @@
       "references": ["ambition"]
   }],
   "related": ["desire", "ambition"],
-  "examples": ["aspiration to be a doctor", "aspiration to be a homeowner"],
-  "opposites": ["aimlessness"],
+  "examples": ["Aspiration to be a doctor.", "Desire to be a homeowner."],
+  "opposites": ["aimlessness","aversion for a particular outcome"],
   "comparisons": [{
       "links": ["ambition"],
       "description": "'Aspiration' is more about a general state of desire while an 'ambition' is more about achieving a specific goal."

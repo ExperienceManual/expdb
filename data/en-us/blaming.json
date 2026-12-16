@@ -1,7 +1,7 @@
 {
     "lang": "en/us",
     "createDate": "20250903",
-    "updateDate": "20250903",
+    "updateDate": "20261214",
     "name": "blaming",
     "valence": 0,
     "quote": "I think he did it.",
@@ -25,15 +25,16 @@
         "sensations": ["judging","shaming someone"],
         "results": ["The accusation may be correct or incorrect, fair or unfair, minor or serious."],
         "related": ["attack"],
-        "personOfInterestExperiences": ["defense","false accusation","shame"],
+        "personOfInterestExperiences": ["defense","guilt","unfair accusation","shame"],
         "opposites": ["defense"],
         "examples": ["The suspect was formally charged with the crime.","She accused him of forgetting to feed the fish."],
         "guidance": [{
-            "description": "If you've been falsely accused, see guidance for 'false accusation'.",
-            "references": ["false accusation"]
+            "description": "If you've been falsely accused, see guidance for 'unfair accusation'.",
+            "references": ["unfair accusation"]
         }]
      },{
         "name": "scapegoating",
+        "alternateNames": ["false accusation"],
         "description": "Assigning responsibility for a negative outcome to someone or something that you know or suspect is not actually the cause.",
         "perceptions": ["Something negative happened.","It's important to assign responsibility to someone or something.","The actual cause is either unknown or is immune to being blamed for some reason.","It would be better to assign responsibility to another person, group, or thing."],
         "desires": ["desire for order"],
@@ -41,7 +42,7 @@
         "related": ["injustice"],
         "opposites": ["desire to be correct"],
         "examples": ["The older sibling broke the vase but accused the younger.","The desperate government blamed the minority group for economic problems."],
-        "personOfInterestExperiences": ["defense","false accusation","resentment"],
+        "personOfInterestExperiences": ["defense","unfair accusation","resentment"],
         "guidance": [{
             "description": "If you've become a scapegoat, here are some references to consider.",
             "references": ["https://www.betterhelp.com/advice/general/what-is-scapegoating-and-why-should-you-avoid-it/","https://www.emmaplunkett.art/art-blog/scapegoat/"]

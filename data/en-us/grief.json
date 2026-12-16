@@ -14,12 +14,12 @@
       "attribution": "Melinda Smith, M.A., Lawrence Robinson and Jeanne Segal, Ph.D.",
       "references": ["https://www.helpguide.org/mental-health/grief/coping-with-grief-and-loss"]
   }],
-  "related": ["denial", "negotiation", "depression", "acceptance"],
+  "related": ["denial", "win-win negotiation", "depression", "acceptance"],
   "opposites": ["happiness", "gaining"],
   "examples": [ "death of a loved one", "losing a sense of safety", "major loss of social status" ],
   "variations": [{
       "name": "anticipatory grief",
-      "description": "Processing a prediction perceived as reliable that the environment is about to change in a major way.",
+      "description": "Processing an expectation perceived as reliable that the environment is about to change in a major way.",
       "perceptions": ["Something terrible is about to happen.","It will change my world in a very negative way."],
       "desires": ["desire for comfort","desire for order","desire for meaning"],
       "sensations": ["fear","anticipation","sadness","anger"],
@@ -46,7 +46,7 @@
       "description": "Inability or unwillingness to process a major negative environmental change.",
       "perceptions": ["Something terrible has happened.","It was something that changes my world in a very negative way.","I should be strong enough to deal with it and just move on."],
       "desires": ["desire for comfort","desire for order"],
-      "sensations": ["losing","dissonance","sadness","anger","endurance"],
+      "sensations": ["losing","dissonance","sadness","anger","mental endurance"],
       "guidance": [{
           "description": "Inhibited grief happens when we unconsciously hold back the natural process of mourning. Sometimes the emotions feel too overwhelming, or there’s pressure—whether from others or ourselves—to 'stay strong' or 'move on.' Recognizing inhibited grief for what it is can be the first, compassionate step toward allowing yourself to heal.",
           "attribution": "mentallystrong.com",

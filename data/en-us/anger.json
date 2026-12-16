@@ -32,13 +32,13 @@
       "description": "Strong negative feeling towards a person or thing caused by a perceived injury, but a recognition that a display of anger is likely to make the problem worse.",
       "perceptions": ["This person or thing has done something I strongly dislike.","It has threatened or damaged my body or reputation.","A display of anger is likely to make the problem worse."],
       "desires": ["desire for safety","desire for social status"],
-      "sensations": ["resentment","injustice","losing","dissonance","endurance"],
+      "sensations": ["resentment","injustice","losing","dissonance","mental endurance"],
       "guidance": [{
           "description": "Anger is a natural human emotion, but when it goes unexpressed or is pushed down, it can start to create hidden challenges in our lives. Repressed anger doesn’t disappear; instead, it often shows up as physical tension, anxiety, mood swings, or self-doubt, affecting both your mental and physical health. Understanding what causes repressed anger and how it manifests can be the first step in bringing it to the surface.",
           "attribution": "Nicole Arzt, LMFT",
           "references": ["https://www.choosingtherapy.com/repressed-anger/"]
       }],
-      "related": ["self-control","fear"],
+      "related": ["self control","fear"],
       "commentaries": [{
           "quote": "Here are some ways repressed anger can affect us: Depression, Subjugation, Paranoia, Self-Righteousness, Passive-Aggressiveness.",
           "attribution": "Imi Lo MA in Psychology Today"

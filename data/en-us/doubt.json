@@ -9,7 +9,7 @@
   "perceptions": ["The outcome of this situation is important, so I'd like to be able to influence it.","But I'm not sure that I know what to do or what's going to happen in this kind of situation."],
   "desires": ["desire for agency","desire for order","desire for comfort"],
   "sensations": ["anxiety","distrust","dissonance"],
-  "related": ["prediction", "skepticism", "anticipation","uncertainty"],
+  "related": ["skepticism", "anticipation","uncertainty"],
   "opposites": ["certainty"],
   "comparisons": [{
       "links": ["uncertainty"],
@@ -20,7 +20,7 @@
       "description": "Being uncertain that your knowledge or skills are up to a particular task.",
       "perceptions": ["The outcome of this situation is important, so I'd like to be able to influence it.","But I'm not sure my knowledge or skills are up to the task."],
       "desires": ["desire for agency"],
-      "sensations": ["anxiety","dissonance","social fear"],
+      "sensations": ["anxiety","dissonance","social anxiety"],
       "results": ["try to find a way to obtain the desired outcome"],
       "related": ["failure","self-condemnation"],
       "comparisons": [{

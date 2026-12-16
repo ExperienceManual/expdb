@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250227",
-  "updateDate": "20250614",
+  "updateDate": "20261213",
   "name": "romantic love",
   "valence": 1,
   "quote": "The old couple held hands on the beach.",
@@ -20,7 +20,6 @@
   "opposites": ["enmity"],
   "variations": [{
       "name": "crush",
-      "description": "A perception that your person of interest is so attractive and wonderful that you'd like to be associated with them.",
       "description": "A sense that having repeated experiences with a particular person would be positive, healthy, and a welcome part of your life. In addition, you find this person attractive or admirable and want them to have a meaningful positive life, but they don't yet feel the same way about you.",
       "perceptions": ["Experiences with this person would likely be positive and healthy.","This person could be a major part of my future.","I find this person attractive or admirable.","I care about this person and want them to have a meaningful happy life to the extent possible.","I don't think this person feels the same way about me, but if they knew me better, they might."],
       "desires": ["desire for social contact","desire for social status","desire for meaning","desire for sex"],

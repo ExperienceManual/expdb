@@ -20,7 +20,7 @@
       "name": "defending life and health",
       "description": "Taking steps to keep yourself or someone else safe from perceived threats ranging from minor illness to mortal danger.",
       "perceptions": ["Someone or something is trying to harm me or someone important to me."],
-      "desires": ["desire to protect","desire for health","desire for safety"],
+      "desires": ["desire to protect","desire for comfort","desire for safety"],
       "sensations": ["will to live","family love","group bond"],
       "related": ["desire for safety", "desire for comfort"]
   },{

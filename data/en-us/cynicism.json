@@ -9,17 +9,17 @@
   "perceptions": ["That person's stated intentions are one thing.","I think their real unspoken intentions are more selfish than what they're showing."],
   "desires": ["desire for order"],
   "sensations": ["distrust","doubt"],
-  "results": ["May assume hidden agendas.","Perhaps attracted to conspiracy theories."],
+  "results": ["May expect hidden agendas.","Perhaps attracted to conspiracy theories."],
   "guidance": [{
       "description": "5 Ways to Overcome Cynicism and Stay Hopeful About Humanity",
       "attribution": "Luke Whelan",
       "references": ["https://rightasrain.uwmedicine.org/mind/well-being/cynicism-hope-resilience"]
   }],
-  "related": ["skepticism", "contrarian", "cheating","misanthropy"],
+  "related": ["skepticism", "cheating","misanthropy"],
   "opposites": ["faith", "goodwill", "trust"],
   "comparisons": [{
       "links": ["cheating"],
-      "description": "Cynicism is a tentative prediction that someone is cheating, or not being fully honest."
+      "description": "Cynicism is a tentative expectation that someone is cheating, or not being fully honest."
   }],
   "variations": [{
       "name": "cynical outlook",

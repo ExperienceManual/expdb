@@ -6,7 +6,7 @@
     "valence": 0,
     "quote": "I'm exhausted.",
     "description": "The sensations involved in moving your body.",
-    "desires": ["desire to move your body","desire for desire to improve the self"],
+    "desires": ["desire to move your body","desire to improve the self"],
     "sensations": ["physical challenge"],
     "opposites": ["laziness"],
     "related": ["physical pain"],
@@ -19,7 +19,7 @@
     "variations": [{
         "name": "social physical activity",
         "description": "Performing a physical activity with other people.",
-        "desires": ["desire to move your body","desire for desire to improve the self","desire for social contact"],
+        "desires": ["desire to move your body","desire to improve the self","desire for social contact"],
         "sensations": ["social contact","physical challenge"],
         "examples": ["Sports.","Dance.","Working out at the health club."],
         "guidance": [{

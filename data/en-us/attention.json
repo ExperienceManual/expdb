@@ -1,7 +1,7 @@
 {
     "lang": "en/us",
     "createDate": "20250809",
-    "updateDate": "20261031",
+    "updateDate": "20261213",
     "name": "attention",
     "alternateNames": ["selective attention"],
     "valence": 0,
@@ -31,8 +31,8 @@
         "examples": ["Texting while navigating the subway.","Talking on the phone while cleaning the house."],
         "opposites": ["sustained attention"],
         "guidance": [{
-            "description": "There are many guides for how to improve your multitasking skills. Here are some:",
-            "references": ["Multitasking skills refer to the capability to handle multiple tasks at once and complete them simultaneously. In essence, it’s about learning how to multitask effectively.","https://www.indeed.com/career-advice/career-development/multi-tasking-skills"]
+            "description": "Multitasking skills refer to the capability to handle multiple tasks at once and complete them simultaneously. In essence, it’s about learning how to multitask effectively.",
+            "references": ["https://www.indeed.com/career-advice/career-development/multi-tasking-skills"]
         },{
             "description": "There are also many guides for how to stop multitasking so you can focus on doing one thing better. Here are some:",
             "references": ["https://online.umn.edu/story/avoid-multitasking","https://www.forbes.com/sites/biancabarratt/2019/01/22/how-to-get-out-of-the-bad-habit-of-multitasking/"]

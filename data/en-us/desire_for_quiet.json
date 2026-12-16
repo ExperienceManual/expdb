@@ -7,7 +7,7 @@
   "quote": "I need to get out of this crazy place.",
   "description": "Physical or mental need for stillness.",
   "perceptions": ["The body wants to rest, or the mind wants to experience stillness."],
-  "related": ["overwhelmed", "tiredness", "tranquility","desire for sleep"],
+  "related": ["overwhelmed", "tiredness", "calmness","desire for sleep"],
   "opposites": ["boredom", "desire for stimulation"],
   "comparisons": [{
     "links": ["overwhelmed"],

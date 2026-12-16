@@ -21,7 +21,7 @@
         "name": "aversion to regret",
         "description": "A desire to avoid doing something (or not doing something) that could result in a negative self-evaluation.",
         "perceptions": ["If I do (or don't do) this thing, I may regret it.","I would prefer to avoid that negative feeling."],
-        "desires": ["desire for comfort","desire to be seen a certain way","desire for excellence"],
+        "desires": ["desire for comfort","desire for social identity","desire for excellence"],
         "sensations": ["anxiety"],
         "related": ["regret"],
         "guidance": [{
@@ -37,7 +37,7 @@
         "name": "aversion to change",
         "description": "A desire to avoid change of some type that could possibly result in doubt, a loss, or regret.",
         "perceptions": ["I understand the current state of things.","If I let them change, I may not understand it as well or it may not be as good.","Best to resist change in this area."],
-        "desires": ["desire for comfort","desire for order","desire to be seen a certain way"],
+        "desires": ["desire for comfort","desire for order","desire for social identity"],
         "sensations": ["anxiety"],
         "related": ["doubt","regret"],
         "guidance": [{
@@ -47,7 +47,7 @@
     }],
     "comparisons": [{
         "links": ["losing"],
-        "description": "The sensation of 'losing' is what happens after you've lost. 'Aversion to loss' is a feeling of anxiety that can arise as you predict a potential loss."
+        "description": "The sensation of 'losing' is what happens after you've lost. 'Aversion to loss' is a feeling of anxiety that can arise as you expect a potential loss."
     }],
     "commentaries": [{
         "quote": "When directly compared or weighted against each other, losses look larger than gains.",

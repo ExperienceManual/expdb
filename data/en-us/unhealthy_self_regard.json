@@ -1,7 +1,7 @@
 {
     "lang": "en/us",
     "createDate": "20250616",
-    "updateDate": "20250616",
+    "updateDate": "20261213",
     "name": "unhealthy self-regard",
     "otherVariations": ["self-righteousness"],
     "valence": -1,
@@ -13,7 +13,7 @@
     "perceptions": ["I'm not comfortable with who I am.","I am not ready to defend my interests when necessary.","I don't have time do things for myself.","I don't care about others and account for their interests in my actions when feasible."],
     "desires": ["desire for order","desire for comfort","desire for meaning"],
     "sensations": ["anxiety","shame","many negative"],
-    "related": ["hubris","narcissism","self-loathing"],
+    "related": ["hubris","narcissism","self loathing"],
     "opposites": ["healthy self-regard"],
     "comparisons": [{
         "links": ["self-doubt","timidness","self-condemnation","self-neglect"],
@@ -36,23 +36,6 @@
         "guidance": [{
             "description": "See guidance for self-esteem.",
             "references": ["self-esteem"]
-        }]
-    },{
-        "name": "timidness",
-        "description": "Not acting on or defending your interests.",
-        "timescale": ["unknown"],
-        "rarity": ["unknown"],
-        "frequency": ["unknown"],
-        "opposites": ["self-respect"],
-        "perceptions": ["I should not represent my preferences in the world.","My capabilities are not good enough to do what's needed."],
-        "desires": ["desire for agency"],
-        "guidance": [{
-            "description": "See guidance for self-respect.",
-            "references": ["self-respect"]
-        }],
-        "comparisons": [{
-            "links": ["self-doubt"],
-            "description": "You might have a negative evaluation of your worth (self-doubt), but not necessarily be timid about expressing yourself."
         }]
     },{
         "name": "self-condemnation",
@@ -97,7 +80,7 @@
     }],
     "spectrum": {
         "unhealthy self-regard": 4,
-        "self-loathing": 8
+        "self loathing": 8
     },
     "models": [{
         "version": "willcox82",
@@ -107,7 +90,7 @@
             "spoke": "scared",
             "parent": "helpless"
         },{
-            "experience": "self-loathing",
+            "experience": "self loathing",
             "modelName": "miserable",
             "spoke": "sad",
             "parent": "depressed"
@@ -137,11 +120,11 @@
               }
             }
         },{
-            "names": ["timidness","self-neglect"],
+            "names": ["self-neglect"],
             "predominantType": "action",
             "levels": {
               "4,3": {
-                "experiences": ["timidness","self-neglect"]
+                "experiences": ["self-neglect"]
               },
               "2,1": {
                 "experiences": ["many"]
