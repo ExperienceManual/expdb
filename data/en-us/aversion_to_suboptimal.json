@@ -1,16 +1,17 @@
 {
     "lang": "en/us",
     "createDate": "20250501",
-    "updateDate": "20260117",
+    "updateDate": "20261216",
     "name": "aversion to suboptimal",
     "alternateNames": ["disappointed by average","negative contrast effect"],
     "tags": ["cognitive bias"],
     "valence": -1,
     "quote": "I only like New York or New Jersey pizza.",
     "description": "Negative feelings about the actual or potential experience of something that is not in the top tier of speed, quality, and cost for that category of thing.",
-    "perceptions": ["I know the good qualities of this kind of thing or activity.","Every instance of that thing or activity should share those good qualities.","This instance does not or I predict it won't.","It disappoints me."],
+    "perceptions": ["I know the good qualities of this kind of thing or activity.","Every instance of that thing or activity should share those good qualities.","This instance does not or I expect it won't.","It disappoints me."],
     "desires": ["desire for excellence","desire for comfort"],
     "sensations": ["dismay","dissatisfaction"],
+    "opposites": ["desire for excellence"],
     "examples": ["This pasta isn't as good as my mom's.","The movie's sequel wasn't as good as the original."],
     "guidance": [{
         "description": "Our brain tends to judge experiences relative to similar experiences. These articles describe this 'contrast effect'. Maybe what's going on right now is objectively bad, or maybe it's just not as good as you had hoped for.",
@@ -21,7 +22,7 @@
     }],
     "comparisons": [{
         "links": ["dismay"],
-        "description": "'Aversion to suboptimal' is a specific 'dismay' or predicted dismay caused by comparing the current experience against a known reference. 'Dismay' itself is more general -- it can happen even if you don't have any similar past experiences."
+        "description": "'Aversion to suboptimal' is a specific 'dismay' or expected dismay caused by comparing the current experience against a known reference. 'Dismay' itself is more general -- it can happen even if you don't have any similar past experiences."
     }],
     "commentaries": [{
         "quote": "The Tyranny of Peak Experience: always banging things against the best of their kind can degrade today's experience by creating sparks of disappointment." 

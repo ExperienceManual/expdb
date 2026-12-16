@@ -12,7 +12,7 @@
   "results": [""],
   "guidance": [{
       "description": "If you are poor financially and need help, consider checking with your local government or religious institutions.",
-      "references": ["search"]
+      "references": ["__SEARCH_LINKS__"]
   }],
   "related": ["dismay"],
   "opposites": ["wealthy"],

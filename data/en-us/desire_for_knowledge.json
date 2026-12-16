@@ -29,7 +29,7 @@
       "description": "Wanting to have your expectations or suspicions confirmed.",
       "perceptions": ["In order to live in the world, I need to understand it.","My expectations and predictions are being tested all the time.","If I'm wrong about things, it must mean I don't understand that thing correctly."],
       "desires": ["desire for agency","desire for safety"],
-      "related": ["pattern confirmed","pattern error"]
+      "related": ["expectation confirmed","expectation error"]
     },{
       "name": "education",
       "description": "Putting effort into learning something about the world that's not directly entertaining. This can be formal or informal, from media or a person, focused or sporadic.",
@@ -52,9 +52,10 @@
       "examples": ["campfire stories","books","movies"]
   },{
       "name": "curious about something",
+      "alternateNames": ["curiosity"],
       "description": "A desire for a specific piece or category of knowledge.",
       "perceptions": ["I would like to know the answer to a particular question.","Knowing this will help me make sense of something bigger."],
-      "desires": ["desire for agency","desire for identity"],
+      "desires": ["desire for agency","desire for social identity"],
       "sensations": ["dissatisfaction"],
       "examples": ["Wanting to know the ending of the story.","Wanting to know why rainbows are multi-colored."],
       "comparisons": [{

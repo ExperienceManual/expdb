@@ -15,15 +15,15 @@
       "attribution": "May Busch",
       "references": ["https://maybusch.com/ready-next-challenge/"]
   }],
-  "related": ["gaining", "losing","power","evaluation"],
+  "related": ["gaining","losing","advantaged","disadvantaged","evaluation"],
   "opposites": ["effortless"],
   "examples": ["sports","art contest","elections","legal case","soothing a family disagreement"],
   "variations": [{
-      "name": "physical challenge`",
+      "name": "physical challenge",
       "description": "A low-stakes situation with multiple outcomes where physical strength, dexterity, tools, and/or skill will decide the result.",
       "perceptions": ["This situation has several possible outcomes.","I prefer some of the outcomes or want to prevent some of them.","I have agency to influence the final outcome."],
       "desires": ["desire for a particular outcome","desire for stimulation","desire for agency","desire to win","desire for order"],
-      "sensations": ["excitement","anxiety","optimism","pessimism","group bond","physical motion"],
+      "sensations": ["excitement","anxiety","optimism","pessimism","group bond","physical activity"],
       "guidance": [{
           "description": "Mental Training for Athletes: 5 Stages of Preparing for a Challenge",
           "attribution": "Becki Rupp",
@@ -35,7 +35,7 @@
       "description": "A high-stakes situation with multiple outcomes where physical strength, dexterity, tools, and/or skill will decide the result.",
       "perceptions": ["This situation has several possible outcomes.","I have a strong preference for which outcomes are desirable.","I have agency to influence the final outcome."],
       "desires": ["desire for a particular outcome","desire for agency","desire to win"],
-      "sensations": ["excitement","anxiety","fear","optimism","pessimism","group bond","physical motion","desire for order"],
+      "sensations": ["excitement","anxiety","fear","optimism","pessimism","group bond","physical activity","desire for order"],
       "guidance": [{
           "description": "Whether you've just enlisted or are getting ready for your next tour of duty, it's critical to prepare a solid mental foundation alongside combat readiness.",
           "attribution": "diamondhousedetox.com",
@@ -94,7 +94,7 @@
       }],
       "examples": ["A pro tennis player against a new player.","An adult arm wrestling a child."]
   },{
-      "name": "subjective challenge`",
+      "name": "subjective challenge",
       "description": "A situation with multiple outcomes where rules alone do not determine the results, but also the hidden preferences of a judge.",
       "perceptions": ["This situation has several possible outcomes.","I prefer some of the outcomes or want to prevent some of them.","I have agency to influence the final outcome.","There are rules and guidelines to this challenge.","Someone will judge which outcome will prevail.","They may have internal state that I cannot influence."],
       "desires": ["desire for a particular outcome","desire for stimulation","desire for agency","desire to win","desire for order"],

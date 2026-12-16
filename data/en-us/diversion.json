@@ -11,7 +11,7 @@
     "perceptions": ["I'm weary of how things are going with my main task or stressed about something that's about to happen.","I'm taking a much-needed break to do something else.","I'll get back to my main task soon."],
     "desires": ["desire for stimulation","desire for comfort","desire for social contact"],
     "sensations": ["satisfaction"],
-    "related": ["procrastination","boredom","enthusuasm"],
+    "related": ["procrastination","boredom","enthusiasm"],
     "examples": ["Taking a short video game break.","Going bowling."],
     "guidance": [{
         "description": "Distractions are often seen as a bad thing. And, in some cases, that’s 100% true. Think about texting while driving, reorganizing your desk to delay work, or indulging in unhealthy habits like alcohol or substance abuse. However, distractions can also be a good thing when they’re conscious and healthy.",
@@ -28,7 +28,7 @@
         "perceptions": ["I'm weary of how things are going with my main task or stressed about something that's about to happen.","I've been taking a lot of breaks to do something else.","I'd rather do this than what I should be doing."],
         "desires": ["desire for stimulation","desire for comfort","desire for social contact"],
         "sensations": ["satisfaction","dissonance","guilt"],
-        "related": ["procrastination","boredom","enthusuasm","unseriousness","laziness"],
+        "related": ["procrastination","boredom","enthusiasm","unseriousness","laziness"],
         "opposites": ["focused attention"],
         "examples": ["Taking an overly long video game break.","Going to the bar often."],
         "comparisons": [{

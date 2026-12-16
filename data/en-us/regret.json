@@ -34,7 +34,7 @@
   "variations": [{
       "name": "fear of missing out",
       "alternateNames": ["fomo"],
-      "description": "A prediction of regret about not being involved in a particular social interaction.",
+      "description": "An expectation of regret about not being involved in a particular social interaction.",
       "perceptions": ["There's a social activity that's going to happen.","If I'm not involved, I might be excluded from important information or weaken a group bond."],
       "desires": ["desire for social contact","desire for social status"],
       "sensations": ["anxiety","losing"],

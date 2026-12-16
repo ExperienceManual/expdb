@@ -9,11 +9,11 @@
   "perceptions": ["I am waiting for something to happen.","I have predictions about what might happen.","I hope for the better outcomes."],
   "desires": ["desire for order","desire for comfort"],
   "sensations": ["hope","worry","hopelessness", "optimism", "pessimism", "doubt","anxiety","fear","impatient endurance"],
-  "related": ["prediction"],
+  "related": ["expectation confirmed","expectation error"],
   "opposites": ["confusion"],
   "comparisons": [{
       "links": ["hope","worry","fear","hopelessness"],
-      "description": "'Anticipation' is the mental loop of imagining the desired or feared outcome. 'Hope', 'worry', and 'fear' are value judgements that get layered onto uncertain predictions. 'Hopelessness' is assuming the worst will happen."
+      "description": "'Anticipation' is the mental loop of imagining the desired or feared outcome. 'Hope', 'worry', and 'fear' are value judgements that get layered onto uncertain predictions. 'Hopelessness' is expecting the worst will happen."
   }],
   "commentaries": [{
       "quote": "We automatically predict what things might happen next, we may try to influence the outcome, and then have to wait to see which prediction happens. That period of anticipation may be pleasant or unpleasant, hopeful or hopeless."

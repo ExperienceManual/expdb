@@ -1,13 +1,12 @@
 {
     "lang": "en/us",
     "createDate": "20250825",
-    "updateDate": "20250825",
+    "updateDate": "20261215",
     "name": "expectation confirmed",
     "alternateNames": ["being correct"],
     "valence": 1,
     "quote": "I knew it.",
-    "description": "Moderate positivity coming from a perception that an important expectation was confirmed. It's a brief mild happiness about being correct, separate from the implications of being right.",
-    "alternateNames": ["core assumption confirmed"],
+    "description": "Moderate positivity coming from a perception that an important pattern was found to be correct. It's a brief mild happiness about being right, separate from the implications of being right.",
     "tags": ["pattern processing"],
     "otherVariations": ["competence"],
     "perceptions": ["To survive in the world, I need to understand it.","A perception matching my expectation proves that I understand this part of the world correctly.","I had prepared myself for a particular outcome that seemed to be important."],
@@ -16,7 +15,7 @@
     "results": ["Confirming an expectation is just the first spark of what may be an avalanche of sensations. If you were right about expecting something good, you'll be happy. If you were right about something bad, you'll still be sad, but you may feel some consolation in having correctly expected the bad thing."],
     "related": ["validation","deduction","generalization","gaining"],
     "opposites": ["expectation error"],
-    "examples": ["Correctly expecting your uncle would be late to dinner.","The election went the way you expected."],
+    "examples": ["Correctly expecting your uncle would be late to dinner.","The election went the way you expected.","Getting the birthday present you'd hoped for."],
     "guidance": [{
         "description": "Being right feels nice. So nice that your brain can actually bend perception through several different cognitive biases. This is why scientists try to be careful before celebrating. Most people much happier when they feel they can trust their intuitions about being right, but for really important things you might consider at least being aware of common biases.",
         "references": ["https://health.clevelandclinic.org/cognitive-bias","https://www.clearerthinking.org/post/how-to-avoid-cognitive-biases","https://www.lesswrong.com/about"]
@@ -25,7 +24,7 @@
         "name": "prediction confirmed",
         "description": "A twinge of positivity coming from a perception that a low-impact prediction was found to be correct. It's a brief mild happiness about being correct, separate from the implications of being right.",
         "tags": ["pattern processing"],
-        "perceptions": ["In order to live in the world, I need to understand it.","This perception confirming my prediction suggests that I understand this part correctly.","It's a good I was right, but it doesn't affect me all that much."],
+        "perceptions": ["In order to live in the world, I need to understand it.","This perception confirming my prediction suggests that I understand this part correctly.","It's good I was right, but it doesn't affect me all that much."],
         "desires": ["desire to be correct"],
         "sensations": ["satisfaction","many"],
         "results": ["A prediction succeeding is the first spark of what may be many sensations. If you were right about predicting something good, you may be doubly satisfied. If you were right about a prediction of something bad happening, you'll still have to deal with the bad thing, but have the consolation of having predicted correctly."],
@@ -36,26 +35,45 @@
             "description": "See guidance for 'expectation confirmed'.",
             "references": ["expectation confirmed"]
         }]
-    },{
-        "name": "guess confirmed",
-        "description": "A mild satisfaction coming from a perception that a low-impact prediction was found to be correct.",
+     },{
+        "name": "core assumption confirmed",
+        "description": "You may barely notice when a deep assumption is confirmed. If you do, it will feel like an obvious validation of a pattern.",
         "tags": ["pattern processing"],
-        "perceptions": ["In order to live in the world, I need to understand it.","This perception confirming my guess suggests that I understand this part correctly.","Cool."],
+        "perceptions": ["In order to live in the world, I need to understand it.","This perception confirms my assumption for good or for bad.","It's not surprising."],
         "desires": ["desire to be correct"],
-        "sensations": ["satisfaction"],
-        "results": ["A correct guess is perceived as no big deal."],
+        "sensations": ["satisfaction","many"],
         "related": ["deduction","generalization"],
-        "opposites": ["guess error"],
-        "examples": ["Getting a trivia question right.","You correctly estimated the number of beans in a jar."]
+        "opposites": ["core assumption error"],
+        "examples": ["You get hungry around dinner time.","Someone on social media is irritated."]
+    },{
+      "name": "confirmation bias",
+      "tags": ["cognitive bias"],
+      "description": "The perception that someone else is only considering the evidence that supports their pre-existing predictions, expectations, or assumptions.",
+      "perceptions": ["That person has ignored something that I perceive as relevant to the situation.","They've done it to avoid dealing with dissonance."],
+      "sensations": ["contempt","dismay","humor"],
+      "personOfInterestExperiences": ["expectation confirmed"],
+      "desires": ["desire for order"],
+      "related": ["bias"],
+      "guidance": [{
+          "description": "Confirmation bias can be reduced with interventions that range from simple decision strategies to more intensive training interventions. A simple strategy one can apply immediately is when testing a hypothesis, make sure to test if alternatives or its negative are true.",
+          "attribution": "Carey Morewedge",
+          "references": ["https://journalistsresource.org/home/confirmation-bias-strategies-to-avoid-it/"]
+      }],
+      "examples": ["Some aspect of events support someone's political views, while other aspects are conveniently ignored."]
     }],
     "comparisons": [{
-        "links": ["prediction confirmed","guess confirmed"],
-        "description": "These are all similar, differing in how much confidence you had in the pattern and the impact to your life. You're most invested in 'core assumptions' and 'expectations', so finding one that's right gives you a little satisfaction even if the outcome turns out to be negative. You're not very invested in 'predictions' so a 'prediction confirmation' doesn't matter so much in the big picture. Finally, you're not emotionally invested in a 'guess' at all, so after a tiny rush of satisfaction about being right, you've already moved on."
+      "links": ["validation"],
+      "description": "'Validation' is a form of external social value. The positivity from confirming an expectation is internal."
+    },{
+        "links": ["prediction confirmed","core assumption confirmed"],
+        "description": "These are similar, differing in how much confidence you had in the pattern and the impact to your life. You're most invested in 'core assumptions' and 'expectations', so finding one that's right gives you a little satisfaction even if the outcome turns out to be negative. You're not very invested in 'predictions' so a 'prediction confirmation' doesn't matter so much in the big picture."
     },{
         "links": ["expectation error"],
         "description": "Being wrong about something generally creates more negativity than being right creates positivity. The brain's reward system is asymmetric: it rewards us a little for being right, but can punish us sternly for being wrong."
     }],
     "commentaries": [{
+        "quote": "We unconsciously confirm thousands of little expectations every day: the car is in the driveway, the morning is hectic, traffic is bad, coffee is good, etc. Most of the time we only notice when something is not confirmed."
+    },{
         "quote": "A correct answer is like an affectionate kiss.",
         "attribution": "Johann Wolfgang von Goethe"
     },{
@@ -70,11 +88,22 @@
     },{
         "quote": "People who care more about being right than ending right prove just how wrong they were all along.",
         "attribution": "Lysa TerKeurst"
+    },{
+        "quote": "The man of science has learned to believe in justification, not by faith, but by verification.",
+        "attribution": "Thomas Huxley"
     }],
     "models": [{
         "version": "em1",
         "variations": [{
-            "names": ["expectation confirmed","prediction confirmed","guess confirmed"],
+            "names": ["expectation confirmed","prediction confirmed","core assumption confirmed"],
+            "predominantType": "action",
+            "levels": {
+              "4,3,2,1": {
+                "experiences": ["expectation confirmed"]
+              }
+            }
+        },{
+            "names": ["confirmation bias"],
             "predominantType": "action",
             "levels": {
               "4,3,2,1": {

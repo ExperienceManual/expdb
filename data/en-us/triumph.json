@@ -14,8 +14,8 @@
       "description": "Even in triumph, you may want to consider victory etiquette.",
       "references": ["https://www.masterclass.com/articles/how-to-show-good-sportsmanship"]
   }],
-  "related": ["vindication","social status", "pride", "gaining"],
-  "opposites": ["losing", "failure"],
+  "related": ["vindication","pride","gaining"],
+  "opposites": ["losing","failure"],
   "models": [{
         "version": "ekmanatlas",
         "entries": [{

@@ -7,7 +7,7 @@
   "quote": "Practice makes perfect.",
   "description": "Wanting to make yourself or the situation better in a particular way.",
   "perceptions": ["Something is not ideal.","I could make it better."],
-  "related": [ "desire for comfort", "desire for social status", "desire for stimulation" , "discomfort","ambition","desire for optimal"],
+  "related": [ "desire for comfort", "desire for social status", "desire for stimulation","desire for excellence","discomfort","ambition","aversion to suboptimal"],
   "opposites": ["laziness"],
   "comparisons": [{
       "links": ["desire for knowledge"],
@@ -21,7 +21,7 @@
       "name": "desire to improve your environment",
       "description": "Dissatisfaction with some aspect of your physical, social, or existential environment that prompts you to want to make a change.",
       "perceptions": ["Some part of my environment is not ideal.","I could make it better."],
-      "desires": ["desire for comfort","desire for health","desire for safety","desire to solve a problem"],
+      "desires": ["desire for comfort","desire for safety","desire to solve a problem","desire for sleep"],
       "sensations": ["dissatisfaction"],
       "results": ["Try to find a way to improve the environment"],
       "examples": ["Calling someone to fix the dishwasher.","Weeding the garden","Apologizing to your sibling","Wanting to live in a clean place with safe water.", "Wanting to stay away from people who are perceived to be a bad influence."]

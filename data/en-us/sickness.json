@@ -8,7 +8,7 @@
   "description": "Sensations from something that is causing the body or mind to not operate as well as it should. There was no impact injury and there may or may not be pain.",
   "perceptions": ["My body or mind is not operating normally.","I was not injured by an impact or cut."],
   "desires": ["desire for comfort"],
-  "sensations": ["discomfort","annoyance","tireness","pain","anxiety"],
+  "sensations": ["discomfort","annoyance","tiredness","pain","anxiety"],
   "results": ["desire to find a way to reduce symptoms"],
   "opposites": ["comfort", "relief"],
   "comparisons": [{
@@ -20,7 +20,7 @@
       "description": "Sensations from something that is causing the body to not operate as well as it should. There was no impact injury and the discomfort caused can range from easily ignorable to debilitating pain.",
       "perceptions": ["My body is not operating normally.","I was not injured by an impact or cut."],
       "desires": ["desire for comfort"],
-      "sensations": ["discomfort","annoyance","tireness","pain","anxiety"],
+      "sensations": ["discomfort","annoyance","tiredness","pain","anxiety"],
       "results": ["desire to find a way to reduce symptoms"],
       "examples": ["viral flu","bacterial infection","sickle cell disease","poison","allergies"],
       "guidance": [{

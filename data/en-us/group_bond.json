@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250301",
-  "updateDate": "20250905",
+  "updateDate": "20261216",
   "name": "group bond",
   "valence": 1,
   "quote": "He's a big fan of the baseball team.",
@@ -15,7 +15,7 @@
       "references": ["https://www.sessionlab.com/blog/team-building-activities/"]
   }],
   "related": ["love"],
-  "opposites": ["group hate"],
+  "opposites": ["group hostility"],
   "examples": ["coworkers", "nationalism"],
   "variations": [{
       "name": "loyalty",
@@ -57,11 +57,7 @@
       "perceptions": ["I'm on a spiritual journey with a group of people.","My interactions with this group are positive.","We support each other in our understanding and in our lives."],
       "desires": ["desire for meaning","desire for social contact"],
       "sensations": ["social contact","meaning"],
-      "guidance": [{
-          "description": "See guidance for 'spiritual friendship'.",
-          "references": ["spiritual friendship"]
-      }],
-      "related": ["spiritual friend"],
+      "related": ["spiritual friendship"],
       "examples": ["religious group"]
   }],
   "commentaries": [{

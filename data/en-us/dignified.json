@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250728",
-  "updateDate": "20250728",
+  "updateDate": "20261216",
   "name": "dignified",
   "valence": 1,
   "quote": "My boss handled the layoffs as professionally as possible.",
@@ -16,7 +16,7 @@
       "references": ["https://www.betterhelp.com/advice/general/what-is-the-true-meaning-of-dignity/"]
   }],
   "related": ["admiration"],
-  "opposites": ["undigified"],
+  "opposites": ["undignified"],
   "comparisons": [{
       "links": ["admiration"],
       "description": "Seeing someone else as being 'dignified' is a specific type of admiration. Specifically, you approve of their calm, mature, patient, serious behavior in a challenging situation."
@@ -33,8 +33,8 @@
         "opposites": ["group hostility"],
         "related": ["justice"],
         "comparisons": [{
-            "links": ["dignity"],
-            "description": "The idea behind 'inherent dignity' is to give people room to improve their self-regard, so perhaps be more likely to act consistently in a dignified way."
+            "links": ["dignified"],
+            "description": "The motivation behind 'inherent dignity' is to give other people room to improve their self-regard, so perhaps be more likely to act consistently in a dignified way."
         }],
         "guidance": [{
             "description": "Promoting human dignity is an active endeavor that requires intentionality and commitment. Here are several practical ways to support and uphold human dignity in our everyday lives.",

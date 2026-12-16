@@ -10,7 +10,7 @@
     "desires": ["desire for social contact","desire for social status"],
     "sensations": ["anxiety","uncertainty","social tension","inappropriate","shyness"],
     "related": ["humor"],
-    "opposites": ["grace"],
+    "opposites": ["social ease","social comfort"],
     "examples": ["Saying something slightly inappropriate.","Physical or verbal stumbling in front of others."],
     "guidance": [{
         "description": "You can work on being less awkward by connecting with empathy, practicing social interactions, and learning to read social cues. We’ll dive into these practical tips, but first, let’s step back and look at this nerve-wracking topic from a broader POV.",
@@ -31,6 +31,7 @@
         "examples": ["Pause in the conversation after someone says something personal.","Someone stumbles physically or verbally."],
         "related": ["judging"],
         "personOfInterestExperiences": ["awkwardness"],
+        "opposites": ["dignified"],
         "guidance": [{
             "description": "This article will help with awkward situations. Instead of getting caught by awkwardness like a deer in headlights, understand how you can master these situations instead.",
             "attribution": "Gil",

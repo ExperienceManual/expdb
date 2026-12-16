@@ -7,7 +7,7 @@
     "valence": 0,
     "description": "Pleasurable sensations associated with stimulation of the genital organ.",
     "desires": ["desire for sex","desire for stimulation","desire for validation","desire for reward chemicals"],
-    "sensations": ["anticipation","delight","stimulation","love","validation","guilt","shame"],
+    "sensations": ["anticipation","delight","excitement","love","validation","guilt","shame"],
     "related": ["temptation","desire for parenthood"],
     "guidance": [{
         "description": "There more varieties of this experience than will be detailed here. This isn't that kind of reference. Consider seeking reputable sources and see the guidelines in 'desire for sex'.",
@@ -15,14 +15,12 @@
     }],
     "variations": [{
         "name": "sexual arousal",
-        "alternateNames": [""],
         "description": "Pleasurable sensations associated with anticipation of sexual activity.",
         "perceptions": ["Sexual contact is a possibility."],
         "desires": ["desire for sex","desire for stimulation","desire for validation","desire for reward chemicals"],
-        "sensations": ["anticipation","delight","stimulation","love","guilt","shame"],
+        "sensations": ["anticipation","delight","excitement","love","guilt","shame"],
         "related": ["temptation","desire for parenthood"],
-        "examples": ["Watching naughty movies.","Seductive signals."],
-        "related": ["temptation"]
+        "examples": ["Watching naughty movies.","Seductive signals."]
     }],
     "commentaries": [{
         "quote": "The desire to make babies is not generally part of the sexual experience. It may be worthwhile to consider your brain's deception in this area.",

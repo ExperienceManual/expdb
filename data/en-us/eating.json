@@ -8,10 +8,9 @@
     "description": "Putting food in your mouth, chewing, and swallowing.",
     "perceptions": ["I'm hungry.","It's time to eat."],
     "desires": ["desire for food"],
-    "sensations": ["comfort","stimulation","surprise","delight","disgust"],
+    "sensations": ["comfort","excitement","surprise","delight","disgust"],
     "results": ["Most of the time, eating is pleasurable. But it can also be disappointing, stressful, or sickening.","Eating is often combined with a social activity."],
     "related": ["consuming"],
-    "opposites": ["no, we're not going there"],
     "examples": ["Breakfast.","Second breakfast.","Snack."],
     "guidance": [{
         "description": "These articles suggest ways to categorize different types of eating habits.",

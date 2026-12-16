@@ -13,16 +13,16 @@
     "desires": ["desire for comfort"],
     "sensations": ["shame"],
     "results": ["treating yourself poorly","mental health issues","substance abuse"],
-    "related": ["unhealthy self regard"],
-    "opposites": ["healthy self refard"],
+    "related": ["unhealthy self-regard"],
+    "opposites": ["healthy self-regard"],
     "guidance": [{
         "description": "There are some general concepts that can help anyone going through a phase of self-loathing. Even if you don’t go to therapy, these key guidelines can help you stay on track — and stop the recurring, self-hating patterns.",
         "attribution": "Julian Selemin",
         "references": ["https://www.webmd.com/mental-health/what-is-self-loathing"]
     }],
     "comparisons": [{
-        "links": ["unhealthy self regard"],
-        "description": "'Self-loathing' is the grandaddy of 'unhealthy self regard' - ticking all the boxes of self-doubt, self-neglect, self-condemnation, and timidness."
+        "links": ["unhealthy self-regard"],
+        "description": "'Self-loathing' is the grandaddy of 'unhealthy self-regard' - ticking all the boxes of self-doubt, self-neglect, self-condemnation, and timidness."
     }],
     "commentaries": [{
         "quote": "I wanted to kill the me underneath. That fact haunted my days and nights. When you realize you hate yourself so much, when you realize that you cannot stand who you are, and this deep spite has been the motivation behind your behavior for many years, your brain can’t quite deal with it. It will try very hard to avoid that realization; it will try, in a last-ditch effort to keep your remaining parts alive, to remake the rest of you.",

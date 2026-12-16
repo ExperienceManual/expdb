@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250503",
-  "updateDate": "20250711",
+  "updateDate": "20261215",
   "name": "paranoia",
   "valence": -1,
   "quote": "I'm afraid a poisonous spider will bite me at night.",
@@ -34,7 +34,7 @@
       "description": "People sometimes use the term 'paranoia' to just mean 'very anxious'. Anxiety is similar, but less stressful: you can be anxious when alert to a potential problem without losing sleep. Paranoia is amped up anxiety not warranted by the situation that drives inconvenient defensive actions."
   },{
       "links": ["paranoid conspiracy"],
-      "description": "Paranoia is more general, not always assuming that a shadowy group is going to cause a problem."
+      "description": "Paranoia has many or unspecified sources, while a paranoid conspiracist frequently predicts that a shadowy group is causing the problem."
   },{
       "links": ["phobia"],
       "description": "A 'phobia' is a fear of being exposed to something. Being 'paranoid' means you're constantly worried that the thing you fear is right around the corner. For example, you may have a phobia of spiders, but might not be paranoid about spiders getting in your luggage."

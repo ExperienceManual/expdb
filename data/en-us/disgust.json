@@ -11,7 +11,7 @@
   "sensations": ["aversion","horror"],
   "results": ["try to avoid the thing"],
   "related": ["dismay", "fear"],
-  "opposites": ["euphoria"],
+  "opposites": ["love this experience"],
   "comparisons": [{
       "links": ["hate"],
       "description": "'Hate is not wanting to experience something, while 'disgust' is that plus a fear that the experience will somehow taint you with an impurity."
@@ -42,6 +42,7 @@
           "references": ["https://www.psychologytoday.com/us/blog/smell-life/201202/taking-control-of-disgust"]
       }],
       "related": ["group bond"],
+      "opposites": ["humor"],
       "examples": ["incest", "cheating", "public urination"]
   },{
       "name": "existential disgust",

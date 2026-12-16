@@ -8,7 +8,7 @@
   "description": "Being part of a group that is considering or implementing a surprise action affecting someone or something. The target of the action may find it positive or negative.",
   "perceptions": ["This group is going to surprise someone with a secret."],
   "desires": ["desire for agency","desire to impact positively","desire to impact negatively"],
-  "sensations": ["group bond","anticipation","excitement","keeping a secret","attack","generosity"],
+  "sensations": ["group bond","anticipation","excitement","withholding","attack","generosity"],
   "results": ["The secret surprise may be positive or negative in nature, and may succeed or fail.","If the objective is to create a negative experience for the target, it's an attack.","If the objective is to create a positive experience for the target, it may be generous."],
   "related": ["surprise"],
   "opposites": ["openness"],

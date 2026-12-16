@@ -15,8 +15,8 @@
       "name": "cute aggression",
       "description": "At its most extreme, aww can become 'cute aggression' where it's mixed with a selfish possessive urge to pinch or squeeze the cute thing.",
       "perceptions": ["Visual or audio perception of a cute baby human or animal."],
-      "desires": ["desire to possess and squeeze this cute creature"],
-      "sensations": ["delight","appreciation"],
+      "desires": ["desire for stimulation","desire for social contact","desire for agency"],
+      "sensations": ["delight","appreciation","love","greed"],
       "related": ["greed"]
   }],
   "spectrum": {

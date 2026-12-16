@@ -1,11 +1,10 @@
 {
   "lang": "en/us",
   "createDate": "20250302",
-  "updateDate": "20250617",
+  "updateDate": "20261213",
   "name": "enmity",
   "valence": -1,
   "quote": "That jerk is blocking my career.",
-  "description": "A deep aversion to the beliefs or actions of another person and a sense they are actively working against your interests.",
   "description": "A sense that your relationship with a particular person is negative, unhealthy, and/or conflicts with an important part of your identity. The relationship is perceived as including mutual disrespect, differing interests, and/or negative history.",
   "perceptions": ["Experiences with this person are quite negative.","They conflict with an important part of one of my identities.","We disrespect each other and have differing interests."],
   "desires": ["desire for order","desire for comfort"],

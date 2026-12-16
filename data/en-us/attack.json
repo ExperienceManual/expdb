@@ -38,7 +38,7 @@
       "desires": ["many"],
       "sensations": ["many"],
       "personOfInterestExperiences": ["defense","anger","anxiety","fear"],
-      "related": ["desire for social status", "desire for social influence", "hate", "ill will", "disrespect", "fear", "anger","vengeance"],
+      "related": ["desire for social status", "desire for social influence", "hate", "ill will", "disrespect", "fear", "anger","vengefulness"],
       "examples": ["War.","Torture.","Murder."],
       "comparisons": [{
           "links": ["attack"],
@@ -54,7 +54,7 @@
       "desires": ["many"],
       "sensations": ["many"],
       "personOfInterestExperiences": ["defense","victim of crime","anger","fear","trauma"],
-      "related": ["attacking life or health of a person","desire for a valued asset", "desire for social status", "desire for sex", "hate", "ill will", "disrespect", "fear", "anger","vengeance"],
+      "related": ["attacking life or health of a person","desire for a valued asset", "desire for social status", "desire for sex", "hate", "ill will", "disrespect", "fear", "anger","vengefulness"],
       "opposites": ["compassion"],
       "examples": ["Mugging.","Rape."]
   },{
@@ -64,7 +64,7 @@
       "desires": ["desire for a valued asset","desire for social status","many"],
       "sensations": ["anger","anxiety","hunger","many"],
       "personOfInterestExperiences": ["defense","victim of crime","anger","anxiety"],
-      "related": ["hate", "ill will", "disrespect", "fear", "anger","vengeance"],
+      "related": ["hate", "ill will", "disrespect", "fear", "anger","vengefulness"],
       "examples": ["Spying.","Tax evasion.","Insider trading."]
   },{
       "name": "attacking life or health of a non-person",
@@ -78,7 +78,7 @@
       "name": "attacking reputation",
       "description": "Taking action to degrade the social status of another.",
       "perceptions": ["This person, or a group they represent, is dangerous to my status or I could benefit from their downgrade."],
-      "desires": ["desire for social status","vengeance"],
+      "desires": ["desire for social status","vengefulness"],
       "personOfInterestExperiences": ["defense","anger","anxiety","fear"],
       "related": [ "criticism" ],
       "examples": ["criticism","libel"]
@@ -86,7 +86,7 @@
       "name": "damage for spite",
       "description": "Damaging something of value to someone else to negatively effect another.",
       "perceptions": ["A person or group values this thing.","They will be affected negatively if it's damaged or destroyed."],
-      "desires": ["vengeance","desire to make your mark"],
+      "desires": ["vengefulness","desire to make your mark"],
       "personOfInterestExperiences": ["defense","anger"],
       "related": ["anger", "resentment"],
       "examples": ["vandalism"]
@@ -137,7 +137,7 @@
               "experiences": ["narration"]
             },
             "3": {
-              "experiences": ["attack","desire for a valued asset","desire for social status","vengeance","desire for sex"]
+              "experiences": ["attack","desire for a valued asset","desire for social status","vengefulness","desire for sex"]
             },
             "2,1": {
               "experiences": ["attack"]

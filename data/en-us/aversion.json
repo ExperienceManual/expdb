@@ -9,16 +9,8 @@
   "perceptions": ["Something brings dismay by being judged as a poorly-formed instance of its type of thing."],
   "results": ["preference to not experience this often"],
   "related": [ "dismay", "disgust","ill will","disrespect","contempt","hate" ],
-  "otherVariations": [ "aversion to cheaters", "aversion to strangers", "aversion to dangerous creatures", "aversion to social attention" ],
+  "otherVariations": [ "aversion to cheaters", "aversion to strangers", "aversion to unpopular creatures", "aversion to social attention" ],
   "opposites": ["appreciation", "desire"],
-  "variations": [{
-      "name": "aversion for a particular outcome",
-      "description": "The sensation of not wanting a particular thing to happen while being aware it might happen.",
-      "desires": ["desire for agency","many"],
-      "sensations": ["hope", "anxiety", "anticipation", "fear"],
-      "examples": ["Not wanting your kid to get hurt in the competition.","Not wanting to find a spider under your bed."],
-      "opposites": ["desire for a particular outcome"]
-  }],
   "comparisons": [{
     "links": ["disgust","hate"],
     "description": "'Disgust' is the perception that the target could somehow contaminate you. Aversion is simply not liking the thing without perceiving that it could somehow taint you. At higher levels of intensity, 'aversion' starts mixing with 'disgust' to become 'hate'."
@@ -33,6 +25,13 @@
     "description": "You can have an aversion to something or someone without necessarily having a sense of 'ill will'. You may just want the punk rocker to change their greasy hair style while not wishing them negativity."
   }],
   "variations": [{
+      "name": "aversion for a particular outcome",
+      "description": "The sensation of not wanting a particular thing to happen while being aware it might happen.",
+      "desires": ["desire for agency","many"],
+      "sensations": ["hope", "anxiety", "anticipation", "fear"],
+      "examples": ["Not wanting your kid to get hurt in the competition.","Not wanting to find a spider under your bed."],
+      "opposites": ["desire for a particular outcome"]
+  },{
       "name": "aesthetic aversion",
       "description": "Something unattractive to the senses or sensibilities in art or music.",
       "perceptions": ["An artistic representation of something brings dismay by being considered poorly-formed for that kind of thing."],

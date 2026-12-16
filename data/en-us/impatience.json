@@ -1,7 +1,7 @@
 {
   "lang": "en/us",
   "createDate": "20250312",
-  "updateDate": "20261101",
+  "updateDate": "20261216",
   "name": "impatience",
   "valence": -1,
   "quote": "We've waited long enough.",
@@ -39,11 +39,11 @@
       "results": ["may be come irritable or even angry"],
       "related": ["unhealthy self-regard"],
       "guidance": [{
-          "description": "Resisting the Temptation to Curate Yourself and Finding the Courage to Embrace Imperfection"
+          "description": "Resisting the Temptation to Curate Yourself and Finding the Courage to Embrace Imperfection",
           "attribution": "Miroslav Volf and Ryan McAnnally-Linz",
           "references": ["https://faith.yale.edu/media/patience-with-yourself"]
       },{
-          "description: "We live in a time where everything can change at an accelerated pace. No protocol exists for a time like this, no wisdom upon which to rely or set a course to follow. If ever there was a time when we should show patience, it would be now, right? After all, we’ve never done this before, and we can’t expect to get it right the first time.",
+          "description": "We live in a time where everything can change at an accelerated pace. No protocol exists for a time like this, no wisdom upon which to rely or set a course to follow. If ever there was a time when we should show patience, it would be now, right? After all, we’ve never done this before, and we can’t expect to get it right the first time.",
           "attribution": "Rochelle Perper, Ph.D.",
           "references": ["https://therapychanges.com/blog/2020/07/how-to-be-patient-with-yourself-and-others-in-a-changing-world/"]
       }],
@@ -55,8 +55,8 @@
       "desires": ["desire for a particular outcome","desire for agency"],
       "sensations": ["annoyance","anxiety"],
       "results": ["time seems to stretch on forever"],
-      "opposites": ["endurance"],
-      "examples": ["The long ticket line isn't going to move faster because I'm irritated about waiting."]
+      "opposites": ["mental endurance","physical endurance"],
+      "examples": ["This line is so slow, but I have to stick it out."]
   }],
   "commentaries": [{
       "quote": "We are prediction machines, so impatience is partly driven by the discomfort of having to face that a prediction was too optimistic."

@@ -11,7 +11,7 @@
   "sensations": ["negative judgment"],
   "personOfInterestExperiences": ["many"],
   "results": ["say something derogatory","treat them with disrespect"],
-  "related": ["unhealthy self regard"],
+  "related": ["unhealthy self-regard"],
   "examples": ["Degrading comments.","Passing someone over for recognition."],
   "guidance": [{
       "description": "None of us can or should respect everything and everybody equally. A pure ban on disrespect is unworkable. We need a different approach to disrespect.",
@@ -69,7 +69,7 @@
           "attribution": "Alex",
           "references": ["https://mindfasting.com/how-to-stop-putting-others-down/"]
       }],
-      "related": ["attacking reputation","unhealthy self regard"]
+      "related": ["attacking reputation","unhealthy self-regard"]
   },{
       "name": "contempt for the childish",
       "description": "A feeling of dislike-for and superiority-over someone due to a judgment that their behavior is silly or not age-appropriate for the context.",
@@ -82,7 +82,7 @@
           "attribution": "Trudi Griffin",
           "references": ["https://www.wikihow.com/Deal-With-an-Overly-Immature-Person"]
       }],
-      "opposites": ["dignity"]
+      "opposites": ["dignified"]
   }],
   "commentaries": [{
       "quote": "We accuse others of what we cannot accept in ourselves.",

@@ -5,7 +5,7 @@
     "name": "embarrassment",
     "valence": -1,
     "quote": "I spilled the drink on my date.",
-    "description": "Dismay about how an action may have brought unwanted negative attention from others with a prediction of a short-term loss of social status.",
+    "description": "Dismay about how an action may have brought unwanted negative attention from others with an expectation of a short-term loss of social status.",
     "perceptions": ["I did something to bring minor negative attention to myself.","I did not want this type of attention.","The impact is uncomfortable but should be relatively short-lived."],
     "desires": ["desire for social status"],
     "sensations": ["dismay","regret"],

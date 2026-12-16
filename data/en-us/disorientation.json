@@ -21,7 +21,7 @@
       "description": "A sense that the current environment does not fit your preferences for language, food, manners, beliefs, architecture, or other social aspects.",
       "perceptions": ["This environment is new and foreign to me.","I don't know what to expect or how to behave.","I don't speak the language."],
       "desires": ["desire for comfort","desire for safety"],
-      "sensations": ["stimulation","novelty","confusion","anxiety","distrust"],
+      "sensations": ["excitement","novelty","confusion","anxiety","distrust"],
       "guidance": [{
           "description": "Feeling homesick in a foreign country? Moving abroad in no way means that you need to forget where you came from! In fact, staying in touch with your roots can make you feel more at home when abroad. So, here are some ways to bring a touch of home to your expat lifestyle.",
           "attribution": "Adriana Stein",
@@ -34,7 +34,7 @@
       "description": "Something fundamental has changed in social surroundings and you're not used to it yet.",
       "perceptions": ["Part of the social environment is new and different.","I'm not sure what to expect or how to behave."],
       "desires": ["desire for comfort","desire for safety","desire for social status"],
-      "sensations": ["stimulation","novelty","confusion","anxiety","distrust"],
+      "sensations": ["excitement","novelty","confusion","anxiety","distrust"],
       "guidance": [{
           "description": "Learn how to adjust to a new boss with a different leadership style using effective communication, taking the initiative, staying observant and flexible, and viewing this new shift as an opportunity.",
           "attribution": "Liz Carmack",
@@ -46,7 +46,7 @@
       "description": "A sense that you're participating in an activity where you're not competent and don't know what's expected.",
       "perceptions": ["This activity is new to me.","I'm not sure what to expect or how to behave."],
       "desires": ["desire for social status"],
-      "sensations": ["stimulation","novelty","confusion","anxiety"],
+      "sensations": ["excitement","novelty","confusion","anxiety"],
       "guidance": [{
           "description": "Practicing a new and challenging activity is a good bet for building and maintaining cognitive skills.",
           "attribution": "Harvard Health Publishing",
@@ -58,7 +58,7 @@
       "description": "A sense that there's something unfamiliar coming from somewhere deep.",
       "perceptions": ["This way of seeing the world is new to me.","I'm not sure what to expect or how to behave."],
       "desires": ["desire for social status"],
-      "sensations": ["stimulation","novelty","confusion","anxiety"],
+      "sensations": ["excitement","novelty","confusion","anxiety"],
       "guidance": [{
           "description": "It can be difficult to figure out what's going on inside. Consider guidance for mediation and prayer.",
           "references": ["meditation","prayer"]

@@ -75,11 +75,11 @@
               }
             }
         },{
-            "names": ["withhold"],
+            "names": ["withholding"],
             "predominantType": "impulse",
             "levels": {
               "4,3": {
-                "experiences": ["withhold"]
+                "experiences": ["withholding"]
               },
               "2,1": {
                 "experiences": ["hide"]
