@@ -8,14 +8,21 @@ class JsonValidationTests(unittest.TestCase):
     def setUpClass(cls):
         cls.repository_root = Path(__file__).resolve().parents[1]
         cls.data_directory = cls.repository_root / "data"
+        cls.json_files = sorted(cls.data_directory.rglob("*.json"))
+
+    def test_at_least_250_json_files_are_checked(self):
+        self.assertGreaterEqual(
+            len(self.json_files),
+            250,
+            f"Expected at least 250 JSON files, found {len(self.json_files)}",
+        )
 
     def test_jsonlint_accepts_all_json_files(self):
-        json_files = sorted(self.data_directory.rglob("*.json"))
-        self.assertTrue(json_files, "No JSON files found")
+        self.assertTrue(self.json_files, "No JSON files found")
 
         result = subprocess.run(
             ["jsonlint", "--quiet", "--no-duplicate-keys", "--continue"]
-            + [str(json_file) for json_file in json_files],
+            + [str(json_file) for json_file in self.json_files],
             capture_output=True,
             text=True,
             check=False,
