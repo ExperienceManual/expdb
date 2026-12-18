@@ -1,0 +1,31 @@
+name: JSON lint
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  json-lint:
+    name: JSON lint and schema validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install JSON validators
+        run: |
+          mkdir -p "$RUNNER_TEMP/jsonlint"
+          cd "$RUNNER_TEMP/jsonlint"
+          npm init --yes
+          npm pkg set "overrides.ajv=8.20.0"
+          npm install --no-audit --no-fund @prantlf/jsonlint@17.0.1
+          npm audit --omit=dev
+          echo "$RUNNER_TEMP/jsonlint/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Run JSON validation tests
+        run: python -m unittest discover -s tests -v
